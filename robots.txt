@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kelintextile-design.github.io/sitemap.xml

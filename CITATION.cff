@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the source pages."
+type: dataset
+title: "Kelin Textile hotel linen catalogue"
+authors:
+  - name: "Nantong Kelin Textile Co., Ltd."
+    website: "https://kelintextile.design"
+version: "978252077a05"
+url: "https://kelintextile.design/data/kelin-hotel-linen-catalog.json"
+repository-code: "https://github.com/kelintextile-design/kelintextile-design.github.io"
+keywords:
+  - hotel linen
+  - textile specifications
+  - dataset
